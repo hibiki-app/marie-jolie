@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Votre panier · Marie Jolie</title>
+  <meta name="description" content="Votre panier Marie Jolie.">
+  <meta name="theme-color" content="#3b0209">
+  <meta name="robots" content="noindex">
+  <meta property="og:site_name" content="Marie Jolie">
+  <meta property="og:title" content="Votre panier · Marie Jolie">
+  <meta property="og:image" content="https://hibiki-app.github.io/marie-jolie/partage.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.bunny.net/css?family=playwrite-fr-moderne:400|andika:400,700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="produits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="large-page">
+      <a class="marque" href="index.html">Marie Jolie</a>
+      <nav aria-label="Menu principal">
+        <a href="index.html#boutique"><span class="large-seul">La </span>boutique</a>
+        <a class="secondaire" href="index.html#commander">Comment commander</a>
+        <a class="secondaire" href="index.html#histoire">À propos</a>
+        <a class="lien-panier" href="panier.html" aria-label="Panier">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.3 12H5.3z"/><path d="M8.5 11V7a3.5 3.5 0 0 1 7 0v4" stroke-linecap="round"/></svg>
+          Panier <span class="compteur" hidden>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="large-page">
+      <h1 class="page-titre">Votre panier</h1>
+      <span class="couture" aria-hidden="true"></span>
+      <div id="panier"></div>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <div class="large-page">
+      <a class="marque" href="index.html">Marie Jolie</a>
+      <ul data-contacts></ul>
+      <ul>
+        <li><a href="infos.html#livraison">Livraison et retours</a></li>
+        <li><a href="infos.html#donnees">Vos données</a></li>
+        <li><a href="infos.html#mentions">Mentions légales</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
